@@ -2,22 +2,36 @@
 # Casos de Teste — Projeto 03: Sistema Financeiro
 
 ## CT001 — Cadastro de receita
+
 **Objetivo:** Verificar se o sistema permite cadastrar uma receita.
 
 **Pré-condição:** Sistema aberto.
 
-**Passos:**
+**Dados utilizados:**
+- Tipo: Entrata
+- Valor: €100
+- Descrição: Salário - teste CT001
+- Categoria: Stipendio
+
+**Passos executados:**
 1. Acessar a opção de adicionar transação.
-2. Selecionar o tipo Receita.
-3. Informar uma descrição.
-4. Informar um valor válido.
-5. Salvar.
+2. Selecionar Entrata.
+3. Informar a descrição.
+4. Informar o valor de €100.
+5. Selecionar a categoria Stipendio.
+6. Informar a data.
+7. Salvar.
 
-**Resultado esperado:** A receita deve ser cadastrada e aparecer na lista de transações. O saldo deve aumentar conforme o valor informado.
+**Resultado esperado:** A receita deve ser cadastrada, aparecer na lista e aumentar o saldo em €100.
 
-**Resultado obtido:** Pendente.
+**Resultado obtido:** Receita cadastrada com sucesso. O lançamento apareceu na lista e os valores de receitas e saldo foram atualizados corretamente.
 
-**Status:** Não executado.
+**Status:** APROVADO.
+
+**Evidências:**
+- [Tela inicial](evidencias/tela-inicial.png)
+- [Receita na lista](evidencias/CT001-lista-receita.png)
+- [Home atualizado](evidencias/CT001-home-atualizado.png)
 
 ---
 
